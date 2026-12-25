@@ -1,0 +1,5 @@
+https://www.youtube.com/watch?v=7pzmeOzSFNM
+
+https://www.youtube.com/watch?v=KuQvJYSw2Hs
+
+LEDIG, C.; THEIS, L.; HUSZÁR, F.; CABALLERO, J.; CUNNINGHAM, A.; ACOSTA, A.; AITKEN, A.; TEJANI, A.; TOTZ, J.; WANG, Z.; SHI, W. Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network. In: IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2017. Disponível em: https://arxiv.org/pdf/1609.04802
